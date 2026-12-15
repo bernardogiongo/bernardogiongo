@@ -1,8 +1,6 @@
 # Olá, eu sou o Bernardo 👋
 
-Sou técnico agrícola formado pelo IFMT Canarana e estou começando Engenharia de Software. Gosto de unir os dois mundos: conheço a rotina do produtor rural e aprendo a programar para resolver problemas dela.
-
-Estou **procurando estágio** em desenvolvimento.
+Sou técnico agrícola formado pelo IFMT Canarana e estou começando Engenharia de Software. Desenvolvo sistemas web, e conhecer de perto o agronegócio é um diferencial que levo para os projetos. Estou procurando estágio em desenvolvimento.
 
 ## Projeto em destaque: AgroBoard
 
